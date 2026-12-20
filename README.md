@@ -32,7 +32,7 @@ Pour en changer plus tard : roue ⚙ → bouton 🌍 **Langue** (traduction à c
 
 | dépôt | quoi |
 |---|---|
-| [iAlt555](https://github.com/ehwaza/iAlt555) | l'assistant IA français — site et console web |
+| [iAlt555](https://github.com/ehwaza/iAlt555) | l'assistant IA multilingue — site et console web |
 | **KHEPRI-7** | la console Windows (ce dépôt) |
 | [jiwik](https://github.com/ehwaza/jiwik) | l'encyclopédie relue par l'IA |
 | [lynx555](https://github.com/ehwaza/lynx555) | la fenêtre où l'agent travaille |
